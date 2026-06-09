@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowSmart | Hydroponic Setup Planning</title>
+    <meta name="description" content="GrowSmart by Farmspherica — Plan your hydroponic farm in minutes. Space calculator and setup wizard.">
+    <meta name="theme-color" content="#0a0f0d">
+    <meta property="og:title" content="GrowSmart — Hydroponic Farm Planner">
+    <meta property="og:description" content="Plan your hydroponic setup in minutes. Powered by Farmspherica Innovations.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="logo">GrowSmart</span>
+                <span class="badge">Powered by Farmspherica</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="#">Home</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="wizard.html">Setup Wizard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content fade-slide-up">
+            <h1>Your Farm. <span class="highlight">Any Space.</span> Starts Here.</h1>
+            <p class="subheadline">Plan your hydroponic setup in minutes — zero guesswork, maximum yield.</p>
+            <div class="hero-buttons">
+                <a href="calculator.html" class="btn btn-primary">Try Space Calculator</a>
+                <a href="wizard.html" class="btn btn-secondary">Start Setup Wizard</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Problem Strip -->
+    <section class="problem-strip">
+        <div class="container cards-row fade-slide-up">
+            <div class="glass-card stat-card">
+                <div class="emoji">🌊</div>
+                <h3>90% More Water Wasted</h3>
+                <p>Traditional farming vs. hydroponics</p>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="emoji">🏙️</div>
+                <h3>60% Urban Population</h3>
+                <p>With no direct access to fresh produce</p>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="emoji">📈</div>
+                <h3>3× Higher Yield</h3>
+                <p>Per square foot with hydroponics</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container fade-slide-up">
+            <h2 class="section-title">How GrowSmart Works</h2>
+            <div class="steps-flow">
+                <div class="step">
+                    <div class="step-icon">📐</div>
+                    <h3>Enter Your Space</h3>
+                    <p>Tell us your dimensions, sunlight, and budget</p>
+                </div>
+                <div class="step-separator">→</div>
+                <div class="step">
+                    <div class="step-icon">🧠</div>
+                    <h3>Get Your Plan</h3>
+                    <p>Our calculator recommends crops and systems instantly</p>
+                </div>
+                <div class="step-separator">→</div>
+                <div class="step">
+                    <div class="step-icon">🌱</div>
+                    <h3>Start Growing</h3>
+                    <p>Follow your personalised checklist and grow</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool Cards -->
+    <section class="tools-section">
+        <div class="container cards-row fade-slide-up">
+            <div class="glass-card tool-card">
+                <div class="tool-icon">🌍</div>
+                <h3>Urban Space Calculator</h3>
+                <p>Enter your balcony, room, or terrace size and instantly see how many plants you can grow, which crops suit your space, and how much you save every month.</p>
+                <a href="calculator.html" class="btn btn-primary">Calculate My Space</a>
+            </div>
+            <div class="glass-card tool-card">
+                <div class="tool-icon">🧙</div>
+                <h3>Hydroponic Setup Wizard</h3>
+                <p>Answer 4 simple questions about your experience, goals, and budget. Get a personalised system recommendation with a full starter checklist.</p>
+                <a href="wizard.html" class="btn btn-primary">Find My Setup</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Counter -->
+    <section class="impact-section" id="impact">
+        <div class="container fade-slide-up">
+            <h2 class="section-title">Farmspherica's Impact — Growing Every Day</h2>
+            <div class="counters-row">
+                <div class="counter-box">
+                    <div class="counter-value"><span id="counter1">0</span><span class="suffix">L</span></div>
+                    <div class="counter-label">Litres of Water Saved</div>
+                </div>
+                <div class="counter-box">
+                    <div class="counter-value"><span id="counter2">0</span><span class="suffix">+</span></div>
+                    <div class="counter-label">Plants Grown</div>
+                </div>
+                <div class="counter-box">
+                    <div class="counter-value"><span id="counter3">0</span><span class="suffix">+</span></div>
+                    <div class="counter-label">Urban Families Supported</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container fade-slide-up">
+            <p>GrowSmart is built on the technology and vision of Farmspherica Innovations Pvt. Ltd. — a pioneering agri-tech startup making sustainable hydroponic farming accessible to every home.</p>
+            <a href="https://www.aavrt.com/" target="_blank" class="about-link">Learn more at aavrt.com</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                GrowSmart · Powered by Farmspherica Innovations Pvt. Ltd.
+            </div>
+            <div class="footer-right">
+                <a href="calculator.html">Calculator</a>
+                <a href="wizard.html">Setup Wizard</a>
+                <a href="https://www.aavrt.com/" target="_blank">aavrt.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 Farmspherica Innovations Pvt. Ltd. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

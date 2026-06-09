@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowSmart | Setup Wizard</title>
+    <meta name="description" content="GrowSmart by Farmspherica — Plan your hydroponic farm in minutes. Space calculator and setup wizard.">
+    <meta name="theme-color" content="#0a0f0d">
+    <meta property="og:title" content="GrowSmart — Hydroponic Farm Planner">
+    <meta property="og:description" content="Plan your hydroponic setup in minutes. Powered by Farmspherica Innovations.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="wizard.css">
+</head>
+<body>
+    <!-- Navbar (Reused) -->
+    <nav id="navbar" class="no-print">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="logo">GrowSmart</span>
+                <span class="badge">Powered by Farmspherica</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="wizard.html">Setup Wizard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar-container no-print">
+        <div class="progress-line-bg">
+            <div class="progress-line-fill" id="progressFill"></div>
+        </div>
+        <div class="progress-steps">
+            <div class="step-indicator active" data-step="1">
+                <div class="circle">1</div>
+                <span>Space & Budget</span>
+            </div>
+            <div class="step-indicator" data-step="2">
+                <div class="circle">2</div>
+                <span>Crop Goal</span>
+            </div>
+            <div class="step-indicator" data-step="3">
+                <div class="circle">3</div>
+                <span>Experience</span>
+            </div>
+            <div class="step-indicator" data-step="4">
+                <div class="circle">4</div>
+                <span>Time</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Compact Hero -->
+    <section class="wizard-hero no-print">
+        <div class="container fade-slide-up">
+            <h1>Find Your Perfect Hydroponic Setup</h1>
+            <p>4 quick questions. A plan built for you.</p>
+        </div>
+    </section>
+
+    <!-- Main Wizard Area -->
+    <section class="wizard-section">
+        <div class="container fade-slide-up visible">
+            <div class="glass-card wizard-card" id="wizardCard">
+                <div class="wizard-slider" id="wizardSlider">
+                    
+                    <!-- Step 1 -->
+                    <div class="wizard-step" id="step1">
+                        <h2>Tell us about your space</h2>
+                        
+                        <div class="form-group">
+                            <label>Space Type</label>
+                            <div class="pill-group" id="wSpacePills">
+                                <button class="pill active" data-value="Balcony">Balcony</button>
+                                <button class="pill" data-value="Room">Room</button>
+                                <button class="pill" data-value="Terrace">Terrace</button>
+                                <button class="pill" data-value="Windowsill">Windowsill</button>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Dimensions (ft)</label>
+                            <div class="dimensions-row">
+                                <input type="number" id="wLength" placeholder="Length" value="10" min="1">
+                                <span>&times;</span>
+                                <input type="number" id="wWidth" placeholder="Width" value="8" min="1">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="label-row">
+                                <label>Budget</label>
+                                <span class="live-value" id="wBudgetLabel">Budget: ₹5000</span>
+                            </div>
+                            <input type="range" id="wBudget" class="styled-slider" min="500" max="50000" step="500" value="5000">
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="wizard-step" id="step2">
+                        <h2>What do you want to grow?</h2>
+                        <p style="color: var(--text-muted); margin-top: -24px; margin-bottom: 24px;">Select all that apply.</p>
+                        <div class="visual-grid" id="cropGrid">
+                            <div class="visual-card" data-value="leafy">
+                                <div class="icon">🥬</div>
+                                <h3>Leafy Greens</h3>
+                                <p>Lettuce, spinach, kale</p>
+                            </div>
+                            <div class="visual-card" data-value="fruiting">
+                                <div class="icon">🍅</div>
+                                <h3>Fruiting Crops</h3>
+                                <p>Tomatoes, chilli, capsicum</p>
+                            </div>
+                            <div class="visual-card" data-value="herbs">
+                                <div class="icon">🌿</div>
+                                <h3>Herbs</h3>
+                                <p>Mint, basil, coriander</p>
+                            </div>
+                            <div class="visual-card" data-value="mixed">
+                                <div class="icon">🥗</div>
+                                <h3>Mixed</h3>
+                                <p>A bit of everything</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="wizard-step" id="step3">
+                        <h2>What's your experience level?</h2>
+                        <div class="horizontal-cards" id="expCards">
+                            <div class="visual-card horiz" data-value="0">
+                                <div class="icon">🌱</div>
+                                <div class="content">
+                                    <h3>Beginner</h3>
+                                    <p>Never grown before. Need simple and low-maintenance.</p>
+                                </div>
+                            </div>
+                            <div class="visual-card horiz" data-value="1">
+                                <div class="icon">🪴</div>
+                                <div class="content">
+                                    <h3>Intermediate</h3>
+                                    <p>Tried soil gardening. Ready to learn nutrients and pH.</p>
+                                </div>
+                            </div>
+                            <div class="visual-card horiz" data-value="2">
+                                <div class="icon">⚗️</div>
+                                <div class="content">
+                                    <h3>Advanced</h3>
+                                    <p>Know my EC, pH, and nutrient ratios. Want maximum yield.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="wizard-step" id="step4">
+                        <h2>How much time can you give daily?</h2>
+                        <div class="time-display" id="timeDisplay">15 mins/day</div>
+                        <p class="time-label" id="timeDesc">Low Maintenance ☕ — Quick daily checks only</p>
+                        <input type="range" id="wTime" class="styled-slider mt-4" min="5" max="60" step="5" value="15">
+                    </div>
+
+                </div>
+
+                <!-- Navigation -->
+                <div class="wizard-nav no-print">
+                    <button class="btn btn-secondary" id="btnBack" style="visibility: hidden;">&larr; Back</button>
+                    <button class="btn btn-primary" id="btnNext">Next &rarr;</button>
+                </div>
+            </div>
+
+            <!-- Output Card (Hidden initially) -->
+            <div class="glass-card output-card hidden" id="outputCard">
+                <h2 class="output-title">✅ Your Perfect Setup</h2>
+                <h1 class="system-name" id="outSysName">System Name</h1>
+                
+                <div class="output-section">
+                    <h3>Why this works for you:</h3>
+                    <p id="outSysWhy">Description goes here.</p>
+                </div>
+
+                <div class="output-row">
+                    <div class="output-metric">
+                        <span class="metric-label">Estimated Cost</span>
+                        <span class="metric-value" id="outSysCost">₹X,XXX - ₹XX,XXX</span>
+                    </div>
+                    <div class="output-metric">
+                        <span class="metric-label">Setup Time</span>
+                        <span class="metric-value" id="outSysTime">X hours</span>
+                    </div>
+                </div>
+
+                <div class="checklist-section">
+                    <h3>Your Starter Checklist</h3>
+                    <div class="checklist" id="outChecklist">
+                        <!-- Injected via JS -->
+                    </div>
+                </div>
+
+                <div class="output-actions no-print">
+                    <a href="https://www.aavrt.com" target="_blank" class="btn btn-primary">Contact Farmspherica &rarr;</a>
+                    <button class="btn btn-secondary" onclick="window.print()">Print / Save Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Reused) -->
+    <footer class="no-print">
+        <div class="footer-container">
+            <div class="footer-left">
+                GrowSmart · Powered by Farmspherica Innovations Pvt. Ltd.
+            </div>
+            <div class="footer-right">
+                <a href="calculator.html">Calculator</a>
+                <a href="wizard.html">Setup Wizard</a>
+                <a href="https://www.aavrt.com/" target="_blank">aavrt.com</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 Farmspherica Innovations Pvt. Ltd. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="wizard.js"></script>
+</body>
+</html>
